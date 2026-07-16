@@ -1,4 +1,0 @@
-Customer: wahab | Car: toyota revo
-Customer: wahab | Car: toyota revo
-Customer: jaweria | Car: abv aa
-Customer: jaweria | Car: abv aa
